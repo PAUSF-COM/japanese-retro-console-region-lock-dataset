@@ -1,0 +1,19 @@
+{
+  "title": "Japanese Retro Console Region Lock Dataset",
+  "id": "quedejapon/japanese-retro-console-region-lock-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "retro-gaming",
+    "region-lock",
+    "ntsc-j",
+    "famicom",
+    "sega-saturn",
+    "gamecube",
+    "dataset"
+  ],
+  "description": "Region-lock status, native NTSC-J support, bypass methods & European power notes across 22 Japanese consoles and handhelds (EN/ES). Source: https://quedejapon.com"
+}
