@@ -1,0 +1,222 @@
+[
+  {
+    "id": "nintendo-famicom-hvc001",
+    "sistema": "Nintendo Famicom (HVC-001)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Conector físico 60 pines + sin chip CIC",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Plug-and-play para cartuchos JP; adaptador 72-a-60 pines para cartuchos NES",
+    "solucion_electrica_eu": "100V AC -> 9V/10V DC Centro Negativo (-) 5.5x2.1mm (HVC-002)",
+    "url_quedejapon": "https://quedejapon.com/collections/famicom"
+  },
+  {
+    "id": "nintendo-super-famicom-shvc001",
+    "sistema": "Nintendo Super Famicom (SHVC-001)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Forma física carcasa + chip bloqueo NTSC-J CIC",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Adaptador Super Key / passthrough o mod SuperCIC 50/60Hz",
+    "solucion_electrica_eu": "100V AC -> 10V DC Centro Negativo (-) 5.5x2.1mm (HVC-002; NO usar fuente PAL AC)",
+    "url_quedejapon": "https://quedejapon.com/collections/super-famicom"
+  },
+  {
+    "id": "nintendo-64-nus001",
+    "sistema": "Nintendo 64 JP (NUS-001)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Pestañas físicas bandeja + chip NTSC CIC-NUS-6102",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Bandeja universal 3D (para USA) + Passport Plus III (para PAL)",
+    "solucion_electrica_eu": "Sustituir fuente externa 100V por fuente oficial PAL EU NUS-002 directamente",
+    "url_quedejapon": "https://quedejapon.com/collections/nintendo-64"
+  },
+  {
+    "id": "nintendo-gamecube-dol001",
+    "sistema": "Nintendo GameCube JP (DOL-001)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Bloqueo IPL por software (NTSC-J vs NTSC-U vs PAL)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Disco Freeloader, Action Replay, chip XenoGC, PicoBoot o interruptor JP/US",
+    "solucion_electrica_eu": "Sustituir bloque 100V por transformador oficial PAL EU DOL-002 directamente",
+    "url_quedejapon": "https://quedejapon.com/collections/gamecube"
+  },
+  {
+    "id": "nintendo-wii-rvl001",
+    "sistema": "Nintendo Wii JP (RVL-001)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Bloqueo de firmware (Menu J) para discos Wii y GameCube",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Priiloader (region-free) vía Homebrew Channel o Gecko OS",
+    "solucion_electrica_eu": "Sustituir bloque 100V por transformador oficial PAL EU RVL-002 directamente",
+    "url_quedejapon": "https://quedejapon.com/collections/wii"
+  },
+  {
+    "id": "nintendo-game-boy-dmg01",
+    "sistema": "Nintendo Game Boy / Pocket / Light (DMG-01 / MGB-001 / MGB-101)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — libre de origen",
+    "solucion_electrica_eu": "Pilas AA/AAA o toma DC centro negativo según revisión",
+    "url_quedejapon": "https://quedejapon.com/collections/game-boy"
+  },
+  {
+    "id": "nintendo-game-boy-color-cgb001",
+    "sistema": "Nintendo Game Boy Color (CGB-001)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — libre de origen",
+    "solucion_electrica_eu": "2x pilas AA o jack 3V DC centro positivo",
+    "url_quedejapon": "https://quedejapon.com/collections/game-boy-color"
+  },
+  {
+    "id": "nintendo-game-boy-advance-agb001",
+    "sistema": "Nintendo Game Boy Advance / SP / Micro (AGB / AGS / OXY)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — libre de origen",
+    "solucion_electrica_eu": "AGB usa 2x AA; SP y Micro usan cargador multi-voltaje 100-240V",
+    "url_quedejapon": "https://quedejapon.com/collections/game-boy-advance"
+  },
+  {
+    "id": "nintendo-ds-ntr-usg",
+    "sistema": "Nintendo DS / DS Lite (NTR-001 / USG-001)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo para cartuchos DS y GBA",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — menú cambiable a inglés/español",
+    "solucion_electrica_eu": "Cargador europeo DS/DS Lite (230V -> 5.2V) totalmente compatible",
+    "url_quedejapon": "https://quedejapon.com/collections/nintendo-ds"
+  },
+  {
+    "id": "nintendo-dsi-twl001",
+    "sistema": "Nintendo DSi / DSi XL JP (TWL-001 / UTL-001)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Libre para cartuchos DS; bloqueado para DSiWare y juegos DSi-enhanced",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Custom firmware (Unlaunch / TWiLight Menu++) desbloquea títulos DSi",
+    "solucion_electrica_eu": "Cargador europeo DSi/3DS WAP-002 (230V -> 4.6V) totalmente compatible",
+    "url_quedejapon": "https://quedejapon.com/collections/nintendo-ds"
+  },
+  {
+    "id": "nintendo-3ds-ctr001",
+    "sistema": "Nintendo 3DS / New 3DS JP (CTR / XL / KTR)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Bloqueo estricto por firmware en 3DS/DSi (DS clásicos siguen libres)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Luma3DS desbloquea ejecución libre de cartuchos EU/US/JP",
+    "solucion_electrica_eu": "Cargador europeo WAP-002 (230V) o cable USB 4.6V",
+    "url_quedejapon": "https://quedejapon.com/collections/nintendo-3ds"
+  },
+  {
+    "id": "sega-mega-drive-haa2510",
+    "sistema": "Sega Mega Drive JP Model 1 & 2 (HAA-2510 / HAA-2502)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Muesca cartucho + jumpers internos JP/EN y 50/60Hz",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Cartucho Mega Key o selector doble 50/60Hz + JPN/ENG",
+    "solucion_electrica_eu": "MD1: 9-10V DC Centro Negativo (-); MD2: 9-10V DC Centro Positivo (+)",
+    "url_quedejapon": "https://quedejapon.com/collections/sega-mega-drive"
+  },
+  {
+    "id": "sega-mega-cd-jp",
+    "sistema": "Sega Mega CD JP Model 1 & 2",
+    "categoria": "Accesorio CD",
+    "tipo_bloqueo_regional": "Comprobación regional en BIOS CD (solo Japón)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "EverDrive PRO / MegaSD con cambio de BIOS o BIOS region-free",
+    "solucion_electrica_eu": "Fuente dedicada 9-10V DC Centro Negativo (-) adicional a la Mega Drive",
+    "url_quedejapon": "https://quedejapon.com/collections/sega-mega-drive"
+  },
+  {
+    "id": "sega-saturn-hst3200",
+    "sistema": "Sega Saturn JP (HST-3200 / HST-3220)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Autenticación física de CD + cabecera regional",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Cartucho Pseudo Saturn Kai, Action Replay 4M Plus o ODE Saroo/Fenrir",
+    "solucion_electrica_eu": "Fuente interna 100V -> Transformador Step-Down 230V->100V o placa ReSaturn PicoPSU",
+    "url_quedejapon": "https://quedejapon.com/collections/sega-saturn"
+  },
+  {
+    "id": "sega-dreamcast-hkt3000",
+    "sistema": "Sega Dreamcast JP (HKT-3000)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Bandera regional GD-ROM (VA0/VA1 acepta discos arranque MIL-CD)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Disco arranque CodeBreaker/Utopia, GDEMU ODE o BIOS region-free",
+    "solucion_electrica_eu": "Fuente interna 100V -> Transformador Step-Down 230V->100V (ATABA 100W+) o DreamPSU",
+    "url_quedejapon": "https://quedejapon.com/collections/sega-dreamcast"
+  },
+  {
+    "id": "sega-game-gear-hgg3210",
+    "sistema": "Sega Game Gear JP (HGG-3210)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — libre de origen",
+    "solucion_electrica_eu": "6x pilas AA o fuente regulada (verificar polaridad según revisión)",
+    "url_quedejapon": "https://quedejapon.com/collections/sega"
+  },
+  {
+    "id": "nec-pc-engine-pi-tg001",
+    "sistema": "NEC PC Engine / CoreGrafx / Duo (PI-TG001 / PI-TG6 / Duo-R)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Pines HuCard invertidos vs TurboGrafx USA; CD-ROM2 es Region-Free",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Adaptador pines para HuCard USA; los juegos en CD funcionan sin bloqueo",
+    "solucion_electrica_eu": "PCE blanco/CoreGrafx: 9V DC Centro Negativo (-); Duo-R/RX: Centro Positivo (+)",
+    "url_quedejapon": "https://quedejapon.com/collections/pc-engine"
+  },
+  {
+    "id": "snk-neo-geo-aes",
+    "sistema": "SNK Neo Geo AES / Neo Geo CD JP",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free; la BIOS fija idioma/censura)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod (UniBIOS 4.0 opcional para alternar JPN/USA/EUR)",
+    "solucion_electrica_eu": "PRO-POW (<90k): 5V 3A Centro Negativo (-); PRO-POW3: 9-10V 1A Centro Negativo (-)",
+    "url_quedejapon": "https://quedejapon.com/collections/neo-geo"
+  },
+  {
+    "id": "sony-playstation-1-scph1000",
+    "sistema": "Sony PlayStation 1 JP (SCPH-1000 to SCPH-9000)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Protección física wobble en CD (NTSC-J)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "Tarjeta FreePSXBoot (sin soldar), cartucho Unirom, xStation ODE o chip MM3",
+    "solucion_electrica_eu": "Fuente interna 100V -> Transformador Step-Down 230V->100V o placa RePSX",
+    "url_quedejapon": "https://quedejapon.com/collections/playstation"
+  },
+  {
+    "id": "sony-playstation-2-scph10000",
+    "sistema": "Sony PlayStation 2 JP (SCPH-10000 / 30000 / 50000 / 70000)",
+    "categoria": "Consola sobremesa",
+    "tipo_bloqueo_regional": "Bloqueo Mechacon en firmware para discos PS1 y PS2",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "FreeMcBoot + OPL (HDD/MX4SIO) o MechaPwn (en modelos 50000/70000+)",
+    "solucion_electrica_eu": "Fat (10000-50000): interna 100V -> Step-Down; Slim 70000+: fuente externa EU 8.5V",
+    "url_quedejapon": "https://quedejapon.com/collections/playstation-2"
+  },
+  {
+    "id": "sony-psp-1000-2000-3000",
+    "sistema": "Sony PSP JP (PSP-1000 / PSP-2000 / PSP-3000)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "100% Region-Free en juegos UMD (UMD Video es Región 2, igual que Europa)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod; ARK-4 CFW permite intercambiar botones X/O",
+    "solucion_electrica_eu": "Cargador oficial multi-voltaje 100-240V AC -> solo adaptador de clavija EU",
+    "url_quedejapon": "https://quedejapon.com/collections/psp"
+  },
+  {
+    "id": "sony-ps-vita-pch1000",
+    "sistema": "Sony PS Vita JP (PCH-1000 OLED / PCH-2000 Slim)",
+    "categoria": "Portátil",
+    "tipo_bloqueo_regional": "Sin bloqueo (100% Region-Free y menú multidioma)",
+    "juega_jp_sin_mod": "Sí (NTSC-J nativo)",
+    "metodo_region_free": "No necesita mod — libre de origen",
+    "solucion_electrica_eu": "Cargador USB multi-voltaje 100-240V -> funciona con cualquier cargador USB EU",
+    "url_quedejapon": "https://quedejapon.com/collections/ps-vita"
+  }
+]
